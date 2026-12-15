@@ -723,6 +723,7 @@ describe("security remediation inputs", () => {
     expect(workflow).toContain("permission-issues: write");
     expect(workflow).not.toContain("INCIDENT_GH_TOKEN");
     expect(workflow).not.toContain("incident-token");
+    expect(workflow).toContain("repository: morpheus-enterprises/morpheus-security");
     expect(workflow).toContain("ref: ${{ inputs.security-sha }}");
   });
 });

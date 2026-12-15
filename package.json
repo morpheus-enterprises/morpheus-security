@@ -28,6 +28,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cpheinrich/morpheus-security.git"
+    "url": "git+https://github.com/morpheus-enterprises/morpheus-security.git"
   }
 }
